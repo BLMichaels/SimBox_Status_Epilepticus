@@ -145,6 +145,26 @@
   
   <script src='story_content/triggers.js' type=text/javascript></script>
 <script src='story_content/user.js' type=text/javascript></script>
+  <script>
+    window.SIMBOX_TRACKING_CONFIG = {
+      caseKey: "SimBox_Status_Epilepticus",
+      endpointUrl: "https://ututhxkwvhpnoyrfjzbu.supabase.co/functions/v1/record-simbox-event",
+      appVersion: "1.0.0",
+      debug: false,
+      startSlideIds: ["5wBOn6JpYuo"],
+      completeSlideIds: ["5aNIF0c6vDb"],
+      startSlideTitles: ["step 1"],
+      completeSlideTitles: ["step 4"],
+      steps: [
+        { id: "5wBOn6JpYuo", title: "Step 1", step: 1 },
+        { id: "6B9cdQYx4Ee", title: "Step 2", step: 2 },
+        { id: "6ojoDsd6uJI", title: "Step 3", step: 3 },
+        { id: "5aNIF0c6vDb", title: "Step 4", step: 4 }
+      ]
+    };
+  </script>
+  <script src="simbox-tracking.js"></script>
+  <script src="simbox-case-hooks.js"></script>
   <div class="slide-loader"></div>
 
   <script>
